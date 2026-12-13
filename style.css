@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    padding: 0;
+        border: 17px solid rgb(149, 49, 49);
+}
+
+.website{
+    display: grid;
+    grid-template-columns: 200px minmax(0, 230px) 110px;
+
+    gap: 20px;
+
+    justify-content: center;
+
+    height: 90vh;
+    padding: 20px;
+}
+
+.intro{
+    font-size: 16px;
+    color: black;
+}
+
+.games .aai , .aapw , .aj , .ultrakill , .blasphemous , .jjba , .ror2, .rw , .thh , .sdr, .drv3 , .drudg , .lda , .tga{
+    max-width: 34%;
+    max-height: auto;
+}
+
+.tma:hover{
+    animation-name: blur;
+    animation-duration: 4s;
+}
+
+.het:hover{
+    animation-name: blur;
+    animation-duration: 4s;
+}
+
+.arac:hover{
+    animation-name: blur;
+    animation-duration: 4s;
+}
+
+.tur:hover{
+    animation-name: blur;
+    animation-duration: 4s;
+}
+
+.gavingif{
+    max-width: 9%;
+    max-height: 9%;
+}
+
+.navbar{
+    margin-right: 40px;
+    color: maroon;
+    
+}
+
+.navbar a{
+    border-style: none none ridge none;
+    margin-bottom: 15px;
+
+    font-size: 20px;
+    text-align: center;
+    text-decoration: underline;
+    color: #750D37;
+}
+
+.navbar li{
+    margin-bottom: 15px;
+    margin-left: 15px;
+
+    background-image: url("010.gif");
+    background-repeat: no-repeat;
+    background-size: 12px 12px;
+    background-position: left center;
+    padding-left: 20px;
+}
+
+.navbar a:hover{
+    color: tomato;
+    animation-name: blur;
+    animation-duration: 4s;
+}
+
+@keyframes blur{
+    50% {filter: blur(1.3px);}
+    100% {filter: blur(1.3px);}
+}
+
+.bottom{
+    margin-bottom: 30px;
+    margin-left: 40%;
+}
